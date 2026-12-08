@@ -1,0 +1,36 @@
+# Custom mutants based on the features listed in vplan.md.
+# Each mutant introduces one change to the original RTL
+# to check whether the testbench can detect the bug.
+
+dut: axi_subsystem.sv
+
+mutants:
+  # F2 - Mutual exclusion
+  - id: arb_double_grant
+    desc: "F2: Both masters can receive a grant at the same time"
+    find: "else if (req0)  gnt0 = 1'b1;"
+    replace: "if (req0)  gnt0 = 1'b1;"
+
+  # F4 - Round-robin arbitration
+  - id: arb_idle_priority_reset
+    desc: "F4: Arbitration priority resets during idle cycles"
+    find: "else if (gnt1) last <= 1'b1;"
+    replace: "else if (gnt1) last <= 1'b1; else last <= 1'b0;"
+
+  # F5 - Region isolation
+  - id: reg0_write_pushes_fifo
+    desc: "F5: Writing to REG0 also pushes data into the FIFO"
+    find: "assign fifo_wr = fifo_data_sel & sel_we;"
+    replace: "assign fifo_wr = (fifo_data_sel | sel_reg0) & sel_we;"
+
+  # F6 - Response validity
+  - id: m0_invalid_response
+    desc: "F6: Master 0 receives rvalid even when master 1 is granted"
+    find: "assign m0_rvalid = gnt0;"
+    replace: "assign m0_rvalid = any_gnt;"
+
+  # F9 - Reset
+  - id: reg1_reset_nonzero
+    desc: "F9: REG1 registers reset to one instead of zero"
+    find: "reg1[i] <= '0;"
+    replace: "reg1[i] <= 32'h00000001;"

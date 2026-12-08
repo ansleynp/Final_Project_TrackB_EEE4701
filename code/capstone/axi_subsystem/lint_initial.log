@@ -1,0 +1,10 @@
+%Warning-DECLFILENAME: axi_subsystem.sv:14:8: Filename 'axi_subsystem' does not match MODULE name: 'rr_arbiter2'
+   14 | module rr_arbiter2 (
+      |        ^~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/DECLFILENAME?v=5.020
+                       ... Use "/* verilator lint_off DECLFILENAME */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: axi_subsystem.sv:84:20: Bits of signal are not used: 'sel_addr'[11:4,1:0]
+                                             : ... note: In instance 'axi_subsystem'
+   84 |     logic [AW-1:0] sel_addr;
+      |                    ^~~~~~~~
+%Error: Exiting due to 2 warning(s)

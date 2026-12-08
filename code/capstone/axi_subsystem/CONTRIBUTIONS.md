@@ -38,7 +38,7 @@ first, so it must be consistent with the four sections above.
 
 | Member | Principal contributions (all four milestones) | Overall share |
 |--------|-----------------------------------------------|--------------:|
-| Ansley Pennywitt | Established the shared GitHub repository, configured the Eustis development environment, and validated the original smoke tests and released mutation pool. | TBD |
+| Ansley Pennywitt | Established the shared GitHub repository, configured the Eustis development environment, and validated the original smoke tests and released mutation pool. Integrated and validated the Track B Python reference model using the provided FIFO reference model and course guide. | TBD |
 |        |                                               |               |
 
 **The three things this team did that we would each defend in an interview:**

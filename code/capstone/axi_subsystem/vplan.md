@@ -74,6 +74,8 @@ An untraceable test is a test nobody can defend.
 | test_isolation_walk | F1, F5, F6, F7, F8 | Directed | Writes only affect the intended register or FIFO. All other registers and regions remain unchanged. Only the granted master receives a valid response |
 | test_random_traffic | F1–F8 | Constrained random | The actual results match the expected results from the reference model throughout the test |
 | test_fifo_boundaries | F7, F8 | Directed | The FIFO works correctly when filling, draining, writing while full, reading while empty, and wrapping around its storage locations |
+| test_response_visibility | F6 | Directed | Only the granted master receives a valid response. Read-data visibility of the losing master is observed and documented |
+| test_address_aliasing | F1, F5, F7, F8 | Directed | Verify address decoding when unused address bits are changed |
 
 ## 5. Risk and spec ambiguity
 

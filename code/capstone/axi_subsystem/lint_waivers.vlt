@@ -1,0 +1,8 @@
+`verilator_config
+
+// The arbiter and interconnect are defined in the same RTL file.
+lint_off -rule DECLFILENAME -file "*axi_subsystem.sv" -lines 14
+
+// Address bits [11:4] and [1:0] are intentionally unused.
+// This behavior is checked in test_address_aliasing.
+lint_off -rule UNUSEDSIGNAL -file "*axi_subsystem.sv" -lines 84
