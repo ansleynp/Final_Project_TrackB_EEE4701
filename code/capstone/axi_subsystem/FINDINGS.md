@@ -1,4 +1,4 @@
-# FINDINGS — <lab / project> · <your name>
+# FINDINGS — Final Project Track B · Ansley Pennywitt, Christian Reyes
 
 > The number is the start of the argument, not the end of it. This file is
 > where you say what the number means and what it does not cover.
@@ -7,12 +7,17 @@
 
 | Pool | found | total | % |
 |------|------:|------:|--:|
-| released (practice) | | | |
+| released (practice) | 8 | 8 | 100% |
 | hidden (reported at grading) | | | |
 
 **Command run:**
 
 ```bash
+python -m craft_mutate.mutate \
+    --tb capstone/axi_subsystem \
+    --sim icarus \
+    --pool capstone/axi_subsystem/mutants_released.yaml \
+    --dut-dir capstone/axi_subsystem
 ```
 
 ## Survivors

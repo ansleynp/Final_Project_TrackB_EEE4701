@@ -1,24 +1,25 @@
-# Contributions — <team name> · <track>
+# Contributions — Final Project Group 3 · Track B
 
-<!-- One file per team. Keep it current throughout the project.
+<!-- Capstone, Milestones 1-4. Lives in your team repo root as CONTRIBUTIONS.md.
+     ONE file per team, updated at every milestone — not written at the end.
      Delete every comment block before you submit. -->
 
 > This file and the git history are cross-checked against each other, and
 > against every member's confidential peer eval. Where the three disagree, the
 > conversation happens *before* the Professionalism row is scored — so make
-> them agree. A file written the night before the deadline will not survive that check, and
+> them agree. A file written the night of M4 will not survive that check, and
 > the way it fails is by being vague.
 
-**Members:** <name (NID) · name (NID) · …>
+**Members:** Ansley Pennywitt (an855434) · Christian Reyes (ch784988)
 **Repo:** <URL>
-**Track:** B — Interconnect
-**Last updated:** <date>
+**Track:** AXI-Lite subsystem
+**Last updated:** 12/8/26
 
 ---
 
 ## How to read this file
 
-Record what each member owned, with the commits, files, or
+Each milestone section lists what each member owned, with the commits, files, or
 tags that show it. "Helped with the testbench" is not a contribution record.
 "Wrote the constrained-random sequence and its coverage bins — `tb/seq_rw.py`,
 commits `a1b2c3d`..`e4f5g6h`" is.
@@ -26,18 +27,18 @@ commits `a1b2c3d`..`e4f5g6h`" is.
 Work that is genuinely shared gets its own row and says how it was shared
 (pairing, review, a split you can describe). Do not inflate, and do not
 flatten real differences into a polite fiction — an honest record of an uneven
-project reads far better than a uniform one nobody believes.
+milestone reads far better than a uniform one nobody believes.
 
 ---
 
 ## Whole-project summary
 
-One row per member, across the whole project. This is the row a reader checks
-first, so it must be consistent with the evidence in the repository.
+One row per member, across all four milestones. This is the row a reader checks
+first, so it must be consistent with the four sections above.
 
-| Member | Principal contributions (whole project) | Overall share |
+| Member | Principal contributions (all four milestones) | Overall share |
 |--------|-----------------------------------------------|--------------:|
-|        |                                               |               |
+| Ansley Pennywitt | Established the shared GitHub repository, configured the Eustis development environment, and validated the original smoke tests and released mutation pool. | TBD |
 |        |                                               |               |
 
 **The three things this team did that we would each defend in an interview:**
@@ -53,7 +54,8 @@ artifact where one exists.
 
 | Member | Contribution | Where it shows |
 |--------|--------------|----------------|
-|        | spec archaeology / vplan authorship / debugging sessions / report prep / review | |
+| Ansley Pennywitt | Repository organization and development environment setup | Initial repository commit and successful Eustis setup |
+|        | spec archaeology / vplan authorship / debugging sessions / demo prep / review | |
 
 ## AI assistance
 
@@ -63,18 +65,18 @@ person, always.
 
 | Where | Used for | Verified by | Where the verification shows |
 |-------|----------|-------------|------------------------------|
-|       |          |             |                              |
+| Initial repository setup | AI assisted with organizing the starter repository, retaining required dependencies, and creating empty deliverable files. | Ansley Pennywitt | Successful compilation, 3/3 smoke tests passed, and 8/8 released mutants detected on Eustis |
 
 ---
 
 ## Attestation
 
 - [ ] Every claim above can be traced to the repo history.
-- [ ] This file was updated throughout the project, not reconstructed at the end.
+- [ ] This file was updated at each milestone, not reconstructed at the end.
 - [ ] Every member has read this file and agrees it is accurate.
 - [ ] Each member has separately submitted their **confidential individual peer
       eval** — teammates' main contributions, an equity judgment, one sentence
-      of evidence each — outside this repo, by the applicable deadline.
+      of evidence each — outside this repo, by the M4 deadline.
 
 <!-- The peer eval is individual and confidential. It does NOT go in the repo,
      and it is not this file. A missing eval is a professionalism problem of
