@@ -9,7 +9,7 @@
 |------|------:|------:|--:|
 | released (practice) | 8 | 8 | 100% |
 | Custom (Ansley) | 5 | 5 | 100% |
-| hidden (reported at grading) | | | |
+| Hidden (before random testing) | 12 | 20 | 60% |
 
 **Command run:**
 
