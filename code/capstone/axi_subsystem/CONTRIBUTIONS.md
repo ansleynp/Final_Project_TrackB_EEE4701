@@ -55,6 +55,7 @@ artifact where one exists.
 | Member | Contribution | Where it shows |
 |--------|--------------|----------------|
 | Ansley Pennywitt | Repository organization and development environment setup | Initial repository commit and successful Eustis setup |
+| Ansley Pennywitt AND Chrisitan Reyes | Read the design specification and developed the verification plan, test matrix, and coverage goals. | vplan.md |
 |        | spec archaeology / vplan authorship / debugging sessions / demo prep / review | |
 
 ## AI assistance
