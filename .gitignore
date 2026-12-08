@@ -1,0 +1,21 @@
+# Local tool environments and editor files
+.venv/
+venv/
+.env
+.env.local
+.direnv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Simulator-generated temporary output
+sim_build*/
+results.xml
+*.vcd
+*.fst
+coverage.dat
+# Keep final evidence files (lint.log, coverage.yml, curve.csv) trackable.
