@@ -1,4 +1,4 @@
-# Coverage closure - Final Project Track B · Ansley Pennywitt, Chrisitan Reyes
+# Coverage closure - Final Project Track B · Ansley Pennywitt, Christian Reyes
 
 > Coverage is a measure of what you *looked at*, never of what is *correct*.
 > A closed model with a weak checker reports 100% and proves nothing. This file

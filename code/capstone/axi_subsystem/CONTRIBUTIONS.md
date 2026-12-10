@@ -58,7 +58,6 @@ artifact where one exists.
 | Christian Reyes | Analyzed the random traffic distribution and identified areas that needed additional testing. | probe.py and closure.md |
 | Christian Reyes | Analyzed functional coverage, identified missing coverage bins, and documented how they were closed. | coverage.yml, curve.csv, and closure.md |
 | Christian Reyes | Analyzed the mutation results and documented the improvement in the hidden mutation score. | FINDINGS.md |
-| Ansley Pennywitt and Christian Reyes | Reviewed the design specification and developed the verification plan, test matrix, and coverage goals. | vplan.md |
 | Ansley Pennywitt and Christian Reyes | Worked together to prepare the final report, summarize the verification results, and identify remaining risks. | REPORT.pdf |
 
 ## AI assistance
