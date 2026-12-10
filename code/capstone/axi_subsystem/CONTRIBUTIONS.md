@@ -11,9 +11,9 @@
 > the way it fails is by being vague.
 
 **Members:** Ansley Pennywitt (an855434) · Christian Reyes (ch784988)
-**Repo:** <URL>
+**Repo:** https://github.com/ansleynp/Final_Project_TrackB_EEE4701.git
 **Track:** AXI-Lite subsystem
-**Last updated:** 12/8/26
+**Last updated:** 12/9/26
 
 ---
 
@@ -39,7 +39,8 @@ first, so it must be consistent with the four sections above.
 | Member | Principal contributions (all four milestones) | Overall share |
 |--------|-----------------------------------------------|--------------:|
 | Ansley Pennywitt | Established the shared GitHub repository, configured the Eustis development environment, and validated the original smoke tests and released mutation pool. Integrated and validated the Track B Python reference model using the provided FIFO reference model and course guide. | TBD |
-| Christian Reyes | Implemented the constrained-random transaction generator and measured the generated traffic using the reference model. | TBD |
+| Christian Reyes | Implemented constrained-random stimulus in env/stimulus.py and measured the generated traffic using probe.py. Developed the functional coverage model in env/coverage.py, the random test in test_random.py, and the FIFO boundary test in test_fifo_boundaries.py. Connected the existing isolation and reset tests to the coverage model. Generated the coverage results in coverage.yml and curve.csv. Created four custom mutants covering F1, F3, F7, and F8. Ran the combined regression and mutation tests. Completed the coverage analysis in closure.md and Strategy 1 in strategies.md. | 50% |
+
 
 **The three things this team did that we would each defend in an interview:**
 
@@ -56,7 +57,10 @@ artifact where one exists.
 |--------|--------------|----------------|
 | Ansley Pennywitt | Repository organization and development environment setup | Initial repository commit and successful Eustis setup |
 | Ansley Pennywitt AND Chrisitan Reyes | Read the design specification and developed the verification plan, test matrix, and coverage goals. | vplan.md |
-|        | spec archaeology / vplan authorship / debugging sessions / demo prep / review | |
+| Christian Reyes | Analyzed the random traffic distribution and identified areas that needed additional testing. | probe.py and closure.md |
+| Christian Reyes | Analyzed functional coverage, identified missing coverage bins, and documented how they were closed. | coverage.yml, curve.csv, and closure.md |
+| Christian Reyes | Analyzed the mutation results and documented the improvement in the hidden mutation score. | FINDINGS.md |
+
 
 ## AI assistance
 
@@ -67,6 +71,10 @@ person, always.
 | Where | Used for | Verified by | Where the verification shows |
 |-------|----------|-------------|------------------------------|
 | Initial repository setup | AI assisted with organizing the starter repository, retaining required dependencies, and creating empty deliverable files. | Ansley Pennywitt | Successful compilation, 3/3 smoke tests passed, and 8/8 released mutants detected on Eustis |
+| env/stimulus.py and probe.py | Helped adapt the random generator and measure the generated traffic. | Christian Reyes | Successful 2,000-cycle probe. |
+| test_fifo_boundaries.py | Helped develop tests for overflow, underflow, data ordering, and pointer wraparound. | Christian Reyes | All 69 FIFO boundary test cycles passed. |
+
+
 
 ---
 
@@ -79,6 +87,3 @@ person, always.
       eval** — teammates' main contributions, an equity judgment, one sentence
       of evidence each — outside this repo, by the M4 deadline.
 
-<!-- The peer eval is individual and confidential. It does NOT go in the repo,
-     and it is not this file. A missing eval is a professionalism problem of
-     its own, independent of how good the project is. -->
