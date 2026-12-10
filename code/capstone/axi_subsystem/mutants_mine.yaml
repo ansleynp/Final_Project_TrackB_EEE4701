@@ -34,3 +34,27 @@ mutants:
     desc: "F9: REG1 registers reset to one instead of zero"
     find: "reg1[i] <= '0;"
     replace: "reg1[i] <= 32'h00000001;"
+
+  # F1 - Register read and write
+  - id: wrong_master_wdata
+    desc: "F1: Write data comes from the wrong master"
+    find: "assign sel_wdata = gnt0 ? m0_wdata : m1_wdata;"
+    replace: "assign sel_wdata = gnt0 ? m1_wdata : m0_wdata;"
+
+  # F3 - Single-master requests
+  - id: m1_single_request_blocked
+    desc: "F3: Master 1 cannot receive consecutive grants"
+    find: "else if (req1)  gnt1 = 1'b1;"
+    replace: "else if (req1)  gnt1 = 1'b0;"
+
+  # F7 - FIFO operations
+  - id: fifo_pop_blocked_when_full
+    desc: "F7: FIFO cannot be read when full"
+    find: "assign fifo_rd = fifo_data_sel & ~sel_we;"
+    replace: "assign fifo_rd = fifo_data_sel & ~sel_we & ~fifo_full;"
+
+  # F8 - FIFO status
+  - id: fifo_count_truncated
+    desc: "F8: FIFO status does not report a count of eight correctly"
+    find: "fifo_count[3:0], fifo_full, fifo_empty"
+    replace: "1'b0, fifo_count[2:0], fifo_full, fifo_empty"

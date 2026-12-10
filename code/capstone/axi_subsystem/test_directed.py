@@ -9,6 +9,7 @@ import cocotb
 
 from env.bus_env import BusEnv, IDLE
 from env.bus_model import FIFO_DATA, FIFO_STAT
+from env.coverage import sample_reset
 
 
 @cocotb.test()
@@ -110,6 +111,17 @@ async def test_reset(dut):
         0x1000, 0x1004, 0x1008, 0x100C
     ]
 
+    # Check the initial arbitration priority
+    await env.cycle((0, 0x0000, 0), (0, 0x1000, 0))
+
+    # Verify the initial register and FIFO values
+    for addr in reg_addrs:
+        await env.one(0, (0, addr, 0))
+
+    await env.one(1, (0, FIFO_STAT, 0))
+
+    sample_reset("initial")
+
     # Write a nonzero value to every register
     for i, addr in enumerate(reg_addrs):
         await env.one(i % 2, (1, addr, 0xABCD0000 + i))
@@ -142,6 +154,9 @@ async def test_reset(dut):
     await env.one(0, (1, FIFO_DATA, 0xDEADBEEF))
     await env.one(1, (0, FIFO_DATA, 0))
     await env.one(0, (0, FIFO_STAT, 0))
+
+    # Record coverage after checking reset following active traffic
+    sample_reset("after_traffic")
 
     dut._log.info("Reset test completed")
 

@@ -9,7 +9,7 @@ SIM           ?= icarus
 DUT ?= $(CURDIR)/axi_subsystem.sv
 VERILOG_SOURCES = $(DUT) $(CURDIR)/fifo.sv
 TOPLEVEL = axi_subsystem
-MODULE   = test_smoke,test_directed,test_isolation
+MODULE   = test_smoke,test_directed,test_isolation,test_random,test_fifo_boundaries
 
 export PYTHONPATH := $(CURDIR)/../../lib:$(PYTHONPATH)
 

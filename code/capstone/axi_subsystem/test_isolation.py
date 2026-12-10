@@ -12,6 +12,7 @@ import cocotb
 
 from env.bus_env import BusEnv
 from env.bus_model import FIFO_DATA, FIFO_STAT
+from env.coverage import sample_isolation
 
 
 # Generate an address table containing all four registers
@@ -106,6 +107,16 @@ async def test_isolation_walk(dut):
                 await check_registers(env, master)
 
             await env.one(other, (0, FIFO_STAT, 0))
+
+            # Determine which register region was tested
+            source = f"REG{addr >> 12}"
+            target = f"REG{1 - (addr >> 12)}"
+
+            # Record the completed region isolation checks
+            sample_isolation(source, target)
+            sample_isolation(source, "FIFO")
+            sample_isolation("FIFO", "REG0")
+            sample_isolation("FIFO", "REG1")
 
             dut._log.info(
                 f"M{master} isolation check passed for {name}"

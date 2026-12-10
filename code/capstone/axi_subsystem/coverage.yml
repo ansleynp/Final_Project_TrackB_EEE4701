@@ -1,0 +1,195 @@
+bus:
+  cover_percentage: 100.0
+  coverage: 86
+  size: 86
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+bus.asks:
+  at_least: 1
+  bins:_hits:
+    both: 616
+    m0 only: 658
+    m1 only: 656
+    nobody: 139
+  cover_percentage: 100.0
+  coverage: 4
+  size: 4
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.asks_x_next_up:
+  at_least: 1
+  bins:_hits:
+    ('both', 0): 302
+    ('both', 1): 314
+    ('m0 only', 0): 89
+    ('m0 only', 1): 569
+    ('m1 only', 0): 578
+    ('m1 only', 1): 78
+    ('nobody', 0): 84
+    ('nobody', 1): 55
+  cover_percentage: 100.0
+  coverage: 8
+  size: 8
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
+bus.fifo_occ:
+  at_least: 1
+  bins:_hits:
+    empty: 19
+    full: 83
+    partial: 197
+  cover_percentage: 100.0
+  coverage: 3
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.fifo_occ_x_op:
+  at_least: 1
+  bins:_hits:
+    ('empty', 'pop'): 11
+    ('empty', 'push'): 8
+    ('full', 'pop'): 33
+    ('full', 'push'): 50
+    ('partial', 'pop'): 85
+    ('partial', 'push'): 112
+  cover_percentage: 100.0
+  coverage: 6
+  size: 6
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
+bus.fifo_op:
+  at_least: 1
+  bins:_hits:
+    pop: 129
+    push: 170
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.isolation:
+  at_least: 1
+  bins:_hits:
+    FIFO->REG0: 16
+    FIFO->REG1: 16
+    REG0->FIFO: 8
+    REG0->REG1: 8
+    REG1->FIFO: 8
+    REG1->REG0: 8
+  cover_percentage: 100.0
+  coverage: 6
+  size: 6
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.master_x_addr_x_op:
+  at_least: 1
+  bins:_hits:
+    (0, 0, 'read'): 44
+    (0, 0, 'write'): 35
+    (0, 12, 'read'): 66
+    (0, 12, 'write'): 62
+    (0, 4, 'read'): 41
+    (0, 4, 'write'): 49
+    (0, 4096, 'read'): 40
+    (0, 4096, 'write'): 35
+    (0, 4100, 'read'): 40
+    (0, 4100, 'write'): 31
+    (0, 4104, 'read'): 41
+    (0, 4104, 'write'): 38
+    (0, 4108, 'read'): 34
+    (0, 4108, 'write'): 48
+    (0, 8, 'read'): 38
+    (0, 8, 'write'): 70
+    (1, 0, 'read'): 38
+    (1, 0, 'write'): 32
+    (1, 12, 'read'): 58
+    (1, 12, 'write'): 62
+    (1, 4, 'read'): 41
+    (1, 4, 'write'): 50
+    (1, 4096, 'read'): 38
+    (1, 4096, 'write'): 46
+    (1, 4100, 'read'): 35
+    (1, 4100, 'write'): 33
+    (1, 4104, 'read'): 44
+    (1, 4104, 'write'): 35
+    (1, 4108, 'read'): 41
+    (1, 4108, 'write'): 49
+    (1, 8, 'read'): 61
+    (1, 8, 'write'): 59
+  cover_percentage: 100.0
+  coverage: 32
+  size: 32
+  type: <class 'cocotb_coverage.coverage.CoverCross'>
+  weight: 1
+bus.next_up:
+  at_least: 1
+  bins:_hits:
+    0: 1053
+    1: 1016
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.reg_addr:
+  at_least: 1
+  bins:_hits:
+    0: 149
+    4: 181
+    8: 228
+    12: 248
+    4096: 159
+    4100: 139
+    4104: 158
+    4108: 172
+  cover_percentage: 100.0
+  coverage: 8
+  size: 8
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.reg_master:
+  at_least: 1
+  bins:_hits:
+    0: 712
+    1: 722
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.reg_op:
+  at_least: 1
+  bins:_hits:
+    read: 700
+    write: 734
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.reset:
+  at_least: 1
+  bins:_hits:
+    after_traffic: 1
+    initial: 1
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+bus.status_count:
+  at_least: 1
+  bins:_hits:
+    0: 12
+    1: 14
+    2: 11
+    3: 5
+    4: 18
+    5: 24
+    6: 26
+    7: 38
+    8: 49
+  cover_percentage: 100.0
+  coverage: 9
+  size: 9
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
